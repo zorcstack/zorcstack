@@ -4,6 +4,6 @@
 
 **Full-stack developer, 24**
 
-I build web apps from the browser to the database.
+I code things, then fix them.
 
 </div>
